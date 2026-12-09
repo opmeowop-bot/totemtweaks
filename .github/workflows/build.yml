@@ -15,6 +15,6 @@ jobs:
       - run: gradle build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: totemtweaks-1.21.11-1.1.0
-          path: build/libs/totemtweaks-1.21.11-1.1.0.jar
+          name: totemtweaks-1.21.11-1.1.1
+          path: build/libs/totemtweaks-1.21.11-1.1.1.jar
           if-no-files-found: error
