@@ -1,2 +1,2 @@
-# totemtweaks
-Changeable totem sizes and extensive customizability of the pop animation.
+# Totem Tweaks 1.1.0
+Experimental standalone Fabric 1.21.11 source. Manual shift-left-click on a totem in the player inventory swaps it to an empty offhand; otherwise vanilla behavior remains. No automatic replenishment. Use only where permitted. Visual size and animation customization are not implemented. This project has not been compiled or runtime tested; mapping and Loom versions and mixin target must be verified by CI and a client launch. Upload extracted contents including .github to repository root, run Build Fabric mod in Actions, download artifact and extract the JAR. Test in single-player first. Independent project, not affiliated with other similarly named mods.
