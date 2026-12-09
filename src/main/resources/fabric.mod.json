@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "totemtweaks",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "name": "Totem Tweaks",
   "description": "Changeable totem sizes and extensive customizability of the pop animation.",
   "environment": "client",
