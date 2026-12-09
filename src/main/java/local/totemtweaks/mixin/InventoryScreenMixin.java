@@ -22,11 +22,17 @@ public abstract class InventoryScreenMixin {
 
         MinecraftClient client = MinecraftClient.getInstance();
 
-        if (!client.isInSingleplayer()) return;
+        if (!client.isInSingleplayer()) {
+            var server = client.getCurrentServerEntry();
+
+            if (server == null ||
+                !server.address.equalsIgnoreCase(
+                    "pojavprac.nextyhost.fun")) {
+                return;
+            }
+        }
+
         if (!(client.currentScreen instanceof InventoryScreen)) return;
-
-        System.out.println("[ManualTotemSwap] Action: " + action);
-
         if (action != SlotActionType.QUICK_MOVE) return;
         if (button != 0) return;
         if (slotId < 9 || slotId > 44) return;
