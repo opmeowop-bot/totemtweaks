@@ -22,16 +22,6 @@ public abstract class InventoryScreenMixin {
 
         MinecraftClient client = MinecraftClient.getInstance();
 
-        if (!client.isInSingleplayer()) {
-            var server = client.getCurrentServerEntry();
-
-            if (server == null ||
-                !server.address.equalsIgnoreCase(
-                    "pojavprac.nextyhost.fun")) {
-                return;
-            }
-        }
-
         if (!(client.currentScreen instanceof InventoryScreen)) return;
         if (action != SlotActionType.QUICK_MOVE) return;
         if (button != 0) return;
